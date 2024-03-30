@@ -45,10 +45,10 @@ export default function Home() {
   return (
     <div className={styles.container}>
       <Head>
-        <title>Binary to Analog Transmission Modes Visualizer</title>
+        <title>Line Coding Waves Visualizer</title>
         <meta
           name="description"
-          content="Using this website you can generate all the binary to analog transmission modes waveforms."
+          content="Using this website you can visualize the waveforms of different line coding techniques."
         />
         <link rel="icon" href="/favicon.ico" />
         <meta
@@ -60,13 +60,13 @@ export default function Home() {
       <main className={styles.main}>
         <Image
           src="/logo.png"
-          alt="Binary to Analog Transmission Modes Visualizer"
+          alt="Line Coding Waves Visualizer"
           className={styles.logo}
           width={100}
           height={100}
         />
         <h1 className={styles.title}>
-          Welcome to Binary to Analog Transmission Modes Visualizer! ✨
+          Welcome to Line Coding Waves Visualizer! ✨
         </h1>
 
         <p className={styles.description}>
@@ -107,7 +107,7 @@ export default function Home() {
               >
                 <Image
                   src={image}
-                  alt="Binary to Analog Transmission Modes Visualizer"
+                  alt="Line Coding Waves Visualizer"
                   width={width}
                   height={height}
                 />
@@ -125,7 +125,7 @@ export default function Home() {
               >
                 <Image
                   src={image}
-                  alt="Binary to Analog Transmission Modes Visualizer"
+                  alt="Line Coding Waves Visualizer"
                   width={width}
                   height={height}
                 />
