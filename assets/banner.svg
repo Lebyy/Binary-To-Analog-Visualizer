@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Binary to Analog Visualizer</title>
+  <desc id="desc">Binary to Analog Visualizer: turn a bit stream into message, carrier, ASK, FSK, and PSK waveform images.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#071426"/><stop offset="55%" stop-color="#0c4a6e"/><stop offset="100%" stop-color="#1e1b4b"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="44"/></filter>
+  </defs>
+  <rect width="1200" height="320" rx="28" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="27" fill="none" stroke="#cbd5e1" stroke-opacity="0.28" stroke-width="2"/>
+  <g opacity="0.36" filter="url(#glow)"><circle cx="938" cy="48" r="84" fill="#22d3ee"/><circle cx="1082" cy="266" r="90" fill="#818cf8"/></g>
+  <g transform="translate(62 46)">
+    <rect width="216" height="30" rx="15" fill="#22d3ee" fill-opacity="0.12" stroke="#67e8f9" stroke-opacity="0.35"/>
+    <text x="16" y="20" fill="#cffafe" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" letter-spacing="1.1">NEXT.JS · CANVAS · BIT STREAMS</text>
+    <text x="0" y="114" fill="#f8fafc" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="59" font-weight="750" letter-spacing="-2.5">Binary → Analog</text>
+    <text x="2" y="160" fill="#cffafe" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22">Waveform visualizations for ASK, FSK, and PSK.</text>
+    <g transform="translate(2 189)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">
+      <rect width="130" height="32" rx="9" fill="#0f172a" fill-opacity="0.84"/><text x="14" y="21" fill="#bae6fd">Next.js 13.0.2</text>
+      <rect x="142" width="150" height="32" rx="9" fill="#0f172a" fill-opacity="0.84"/><text x="156" y="21" fill="#c4b5fd">napi-rs canvas</text>
+      <rect x="304" width="152" height="32" rx="9" fill="#0f172a" fill-opacity="0.84"/><text x="318" y="21" fill="#86efac">TypeScript 4.8</text>
+    </g>
+  </g>
+  <g transform="translate(748 46)">
+    <rect width="390" height="228" rx="24" fill="#06101f" fill-opacity="0.82" stroke="#94a3b8" stroke-opacity="0.3"/>
+    <text x="24" y="38" fill="#94a3b8" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" letter-spacing="1.4">WAVEFORM ROWS</text>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">
+      <rect x="24" y="61" width="342" height="30" rx="9" fill="#0c4a6e" stroke="#38bdf8" stroke-opacity="0.45"/><text x="38" y="81" fill="#bae6fd">message</text>
+      <rect x="24" y="99" width="342" height="30" rx="9" fill="#1e3a8a" stroke="#818cf8" stroke-opacity="0.45"/><text x="38" y="119" fill="#e0e7ff">carrier</text>
+      <rect x="24" y="137" width="342" height="30" rx="9" fill="#3b0764" stroke="#c084fc" stroke-opacity="0.45"/><text x="38" y="157" fill="#e9d5ff">ASK</text>
+      <rect x="24" y="175" width="342" height="30" rx="9" fill="#052e16" stroke="#86efac" stroke-opacity="0.45"/><text x="38" y="195" fill="#dcfce7">FSK · PSK</text>
+    </g>
+  </g>
+</svg>
